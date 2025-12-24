@@ -1,0 +1,42 @@
+.detail-container{
+  margin-top: 50px;
+}
+.datail-img-area{
+  display: flex;
+  justify-content: center;
+}
+.datail-img{
+  width: 90%;
+  border-radius: 4px;
+}
+.detail-info-area{
+  padding-left: 30px;
+}
+.datail-title{
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.datail-price{
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.datail-choice{
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.detail-size-select{
+  width:200px;
+  padding: 8px;
+  border: 1px solid #333;
+  margin-bottom: 20px;
+}
+.datail-add-btn{
+  width: 80%;
+  height: 45px;
+  background-color: #111;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+}
